@@ -13,6 +13,9 @@
   ],
   "author": "posx team",
   "license": "MIT",
+  "publishConfig": {
+    "registry": "https://packages.agenteehq.com/npm/posx/"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/ionic-team/create-capacitor-plugin.git"
